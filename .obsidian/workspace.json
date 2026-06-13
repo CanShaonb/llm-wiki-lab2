@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "906c28af543e6503",
+    "type": "split",
+    "children": [
+      {
+        "id": "0e29c074883be41c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "912fb1c392e8ad08",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/articles/又一个神级 Claude Code 插件，开源了！.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "又一个神级 Claude Code 插件，开源了！"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2f5d5a925f077175",
+    "type": "split",
+    "children": [
+      {
+        "id": "791dd04c3150c8f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cac9547f9c5876e6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "18ad1206b881ec50",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "912b7a288a175980",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "da6de231d06f7aef",
+    "type": "split",
+    "children": [
+      {
+        "id": "125d7a4ca8c7f0db",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ecf3be2d19b5ff5c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "raw/articles/又一个神级 Claude Code 插件，开源了！.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "又一个神级 Claude Code 插件，开源了！ 的反向链接列表"
+            }
+          },
+          {
+            "id": "63b15a4aafbc2471",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "raw/articles/又一个神级 Claude Code 插件，开源了！.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "又一个神级 Claude Code 插件，开源了！ 的出链列表"
+            }
+          },
+          {
+            "id": "e6d73a78afc5f677",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "2be9a75611de63de",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "32ac526e1ae4df0f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "raw/articles/又一个神级 Claude Code 插件，开源了！.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "又一个神级 Claude Code 插件，开源了！ 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "cac9547f9c5876e6",
+  "lastOpenFiles": [
+    "wiki/concepts/evermem-claude-code.md",
+    "wiki/concepts/Agent 长期记忆.md",
+    "wiki/concepts/EverOS.md",
+    "wiki/sources/又一个神级 Claude Code 插件，开源了 - EverOS 长期记忆系统.md",
+    "中俄关系.md",
+    "raw/articles/又一个神级 Claude Code 插件，开源了！.md",
+    "CLAUDE.md",
+    "wiki/entities/美国.md",
+    "中朝关系.md",
+    "wiki/concepts/中美关系.md",
+    "wiki/entities/特朗普.md",
+    "wiki/entities/习近平.md",
+    "wiki/sources/外交部通报 - 特朗普2026年5月访华安排.md",
+    "wiki/entities/金正恩.md",
+    "wiki/concepts/中俄睦邻友好合作条约.md",
+    "wiki/concepts/中俄教育年.md",
+    "wiki/concepts/中朝友好合作互助条约.md",
+    "wiki/sources/Karpathy - LLM Wiki.md",
+    "wiki/entities/朝鲜.md",
+    "wiki/sources/第一观察 - 习近平2026年6月访朝推动中朝关系发展.md",
+    "wiki/sources/5·19俄罗斯总统访华 - 普京2026年国事访问.md",
+    "wiki/sources/_template.md",
+    "wiki/entities/普京.md",
+    "wiki/entities/_template.md",
+    "wiki/topics/Second Brain.md",
+    "wiki/overview.md",
+    "wiki/maps",
+    "tools/search-wiki.ps1",
+    "tools",
+    "templates",
+    "system/rubrics",
+    "system/workflows",
+    "system",
+    "wiki/analyses",
+    "wiki/entities",
+    "wiki/sources"
+  ]
+}
